@@ -14,10 +14,9 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 * [05 - Logic Synthesis & Timing Constraints (SDC)](05-logic-synthesis-sdc/learning-path.md)
 * [06 - Basic Gate-Level Simulation (GLS)](06-basic-gate-level-simulation/learning-path.md)
 
-### 2. [Second Domain Name]
-* *Learning paths under `<second-domain-folder>/` (coming soon).*
 
-## Domain 3: Analog Layout Design
+
+## Domain 2: Analog Layout Design
 
 | Stage | Topic | Focus Areas |
 |-------|-------|-------------|
@@ -34,7 +33,10 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 | 11 | [Parasitic Extraction (PEX)](./analog-layout-design/11-parasitic-extraction-pex/learning-path.md) | Parasitic resistance and capacitance |
 | 12 | [Post-Layout Simulation](./analog-layout-design/12-post-layout-simulation/learning-path.md) | Performance, mismatch, and PVT analysis |
 | 13 | [Reliability and Signoff](./analog-layout-design/13-reliability-and-signoff/learning-path.md) | Electromigration, latch-up, antenna effects, and GDSII |
-### 2. [Digital Physical Design]
+
+
+
+### Domain 3: [Digital Physical Design]
 •⁠  ⁠[01 - Digital Electronics](Digital_Physical_Design/1.Digital_Electronics/)
 •⁠  ⁠[02 - CMOS and MOSFET](Digital_Physical_Design/2.CMOS_and_MOSFET/)
 •⁠  ⁠[03 - RTL](Digital_Physical_Design/3.RTL/)
@@ -49,4 +51,4 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 •⁠  ⁠[12 - Timing Closure and ECO](Digital_Physical_Design/12.Timing_Closure_and_ECO/)
 •⁠  ⁠[13 - Physical Verification](Digital_Physical_Design/13.Physical_Verification/)
 •⁠  ⁠[14 - Signoff and GDSII](Digital_Physical_Design/14.Signoff_and_GDSII/)
-### 3.3rd Domain name
+

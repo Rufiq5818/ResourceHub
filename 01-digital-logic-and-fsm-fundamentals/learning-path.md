@@ -1,21 +1,12 @@
-# Learning Path 1: Digital Logic & FSM Fundamentals
+# 01 Digital Logic and FSM Fundamentals
 
-## Overview
-Builds the foundational hardware thinking required before writing RTL—covering combinational/sequential elements, timing basics, and Finite State Machines (Moore and Mealy) as the bridge from problem logic to hardware architecture.
+Build solid combinational, sequential, and state-machine foundations before writing RTL.
 
-## What Should Be Learned
+## Topic progression
+Number systems and boolean algebra -> logic gates and timing basics -> combinational blocks (mux, decoder, encoder, adder, comparator) -> latches and flip-flops -> registers, shift registers, and counters -> finite state machines (Mealy and Moore) -> clock, reset, and setup/hold awareness.
 
-### 1. Boolean & Combinational Logic
-* Review Boolean algebra identities, De Morgan's laws, and Karnaugh map (K-map) simplification to reduce logic depth.
-* Practice constructing truth tables and logic equations for multiplexers, decoders, encoders, priority encoders, adders, subtractors, and comparators.
-* Draw gate-level and block-level representations so you can see how expressions turn into physical gates.
+## Hands-on drill
+Design a sequence detector FSM (Mealy or Moore) and draw its state transition diagram along with a sample clock/reset/input/output waveform.
 
-### 2. Sequential Elements & Timing Basics
-* Study the difference between level-sensitive latches and edge-triggered flip-flops (D-FF), including asynchronous vs. synchronous clear/preset behavior.
-* Learn the definitions and timing relationships of clock-to-Q delay ($T_{cq}$), setup time ($T_{su}$), hold time ($T_{hold}$), and combinational path delay ($T_{comb}$).
-* Practice writing out the setup and hold timing inequalities on paper to see how clock period limits maximum operating frequency and how fast paths can cause hold violations.
-
-### 3. Control vs. Datapath & FSM Modeling
-* Practice splitting a problem into **control** (decisions, modes, sequencing) and **datapath** (counters, registers, arithmetic/shift operations).
-* Learn the exact distinction between **Moore FSMs** (output depends only on current state) and **Mealy FSMs** (output depends on current state and current inputs), including trade-offs in state count, output timing, and glitch susceptibility.
-* Practice drawing State Transition Diagrams (states, reset entry, transition conditions, and outputs) and converting them into State Transition Tables before writing any HDL.
+## Readiness check
+Explain the difference between combinational and sequential logic, Mealy and Moore FSMs, and why synchronous resets behave differently from asynchronous resets.

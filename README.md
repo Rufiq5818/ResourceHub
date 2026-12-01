@@ -17,5 +17,5 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 ### 2. [Second Domain Name]
 * *Learning paths under `<second-domain-folder>/` (coming soon).*
 
-### 3. [Analog IC Layout Design Roadmap1]
+### 3. [Analog IC Layout Design flow]
 * *Learning paths under `<third-domain-folder>/` (coming soon).*

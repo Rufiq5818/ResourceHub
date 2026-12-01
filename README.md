@@ -15,7 +15,7 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 * [06 - Basic Gate-Level Simulation (GLS)](06-basic-gate-level-simulation/learning-path.md)
 
 ### 2. [Second Domain Name]
-* *Learning paths under `<second-domain-folder>/` (coming soon).*
+* *Learning paths under `<Digital Physical Design>/` (coming soon).*
 
 ### 3. [Third Domain Name]
 * *Learning paths under `<third-domain-folder>/` (coming soon).*

@@ -14,7 +14,7 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 * [05 - Logic Synthesis & Timing Constraints (SDC)](05-logic-synthesis-sdc/learning-path.md)
 * [06 - Basic Gate-Level Simulation (GLS)](06-basic-gate-level-simulation/learning-path.md)
 
-### 2. [Digital Physical Design]
+### 2. [Digital Physical Designn]
 * *Learning paths under `<second-domain-folder>/` (coming soon).*
 
 ### 3. [Third Domain Name]

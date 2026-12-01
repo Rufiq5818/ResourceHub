@@ -34,3 +34,19 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 | 11 | [Parasitic Extraction (PEX)](./analog-layout-design/11-parasitic-extraction-pex/learning-path.md) | Parasitic resistance and capacitance |
 | 12 | [Post-Layout Simulation](./analog-layout-design/12-post-layout-simulation/learning-path.md) | Performance, mismatch, and PVT analysis |
 | 13 | [Reliability and Signoff](./analog-layout-design/13-reliability-and-signoff/learning-path.md) | Electromigration, latch-up, antenna effects, and GDSII |
+### 2. [Digital Physical Design]
+•⁠  ⁠[01 - Digital Electronics](Digital_Physical_Design/1.Digital_Electronics/)
+•⁠  ⁠[02 - CMOS and MOSFET](Digital_Physical_Design/2.CMOS_and_MOSFET/)
+•⁠  ⁠[03 - RTL](Digital_Physical_Design/3.RTL/)
+•⁠  ⁠[04 - Linux and Tcl](Digital_Physical_Design/4.Linux_and_Tcl/)
+•⁠  ⁠[05 - Logic Synthesis](Digital_Physical_Design/5.Logic_Synthesis/)
+•⁠  ⁠[06 - Static Timing Analysis](Digital_Physical_Design/6.Static_Timing_Analysis/)
+•⁠  ⁠[07 - Floorplanning](Digital_Physical_Design/7.Floorplanning/)
+•⁠  ⁠[08 - Power Planning](Digital_Physical_Design/8.Power_Planning/)
+•⁠  ⁠[09 - Placement and Optimization](Digital_Physical_Design/9.Placement_and_Optimization/)
+•⁠  ⁠[10 - Clock Tree Synthesis](Digital_Physical_Design/10.Clock_Tree_Synthesis/)
+•⁠  ⁠[11 - Routing](Digital_Physical_Design/11.Routing/)
+•⁠  ⁠[12 - Timing Closure and ECO](Digital_Physical_Design/12.Timing_Closure_and_ECO/)
+•⁠  ⁠[13 - Physical Verification](Digital_Physical_Design/13.Physical_Verification/)
+•⁠  ⁠[14 - Signoff and GDSII](Digital_Physical_Design/14.Signoff_and_GDSII/)
+### 3.3rd Domain name

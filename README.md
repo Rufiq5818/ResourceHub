@@ -15,19 +15,18 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 * [06 - Basic Gate-Level Simulation (GLS)](06-basic-gate-level-simulation/learning-path.md)
 
 ### 2. [Digital Physical Design]
-1.Digital_Electronics/README.md
-2.CMOS_and_MOSFET/README.md
-3.RTL/README.md
-4.Linux_and_Tcl/README.md
-5.Logic_Synthesis/README.md
-6.Static_Timing_Analysis/README.md
-7.Floorplanning/README.md
-8.Power_Planning/README.md
-9.Placement_and_Optimization/README.md
-10.Clock_Tree_Synthesis/README.md
-11.Routing/README.md
-12.Timing_Closure_and_ECO/README.md
-13.Physical_Verification/README.md
-14.Signoff_and_GDSII/README.md
-### 3. [Third Domain Name]
-* *Learning paths under `<third-domain-folder>/` (coming soon).*
+•⁠  ⁠[01 - Digital Electronics](Digital_Physical_Design/1.Digital_Electronics/)
+•⁠  ⁠[02 - CMOS and MOSFET](Digital_Physical_Design/2.CMOS_and_MOSFET/)
+•⁠  ⁠[03 - RTL](Digital_Physical_Design/3.RTL/)
+•⁠  ⁠[04 - Linux and Tcl](Digital_Physical_Design/4.Linux_and_Tcl/)
+•⁠  ⁠[05 - Logic Synthesis](Digital_Physical_Design/5.Logic_Synthesis/)
+•⁠  ⁠[06 - Static Timing Analysis](Digital_Physical_Design/6.Static_Timing_Analysis/)
+•⁠  ⁠[07 - Floorplanning](Digital_Physical_Design/7.Floorplanning/)
+•⁠  ⁠[08 - Power Planning](Digital_Physical_Design/8.Power_Planning/)
+•⁠  ⁠[09 - Placement and Optimization](Digital_Physical_Design/9.Placement_and_Optimization/)
+•⁠  ⁠[10 - Clock Tree Synthesis](Digital_Physical_Design/10.Clock_Tree_Synthesis/)
+•⁠  ⁠[11 - Routing](Digital_Physical_Design/11.Routing/)
+•⁠  ⁠[12 - Timing Closure and ECO](Digital_Physical_Design/12.Timing_Closure_and_ECO/)
+•⁠  ⁠[13 - Physical Verification](Digital_Physical_Design/13.Physical_Verification/)
+•⁠  ⁠[14 - Signoff and GDSII](Digital_Physical_Design/14.Signoff_and_GDSII/)
+### 3.3rd Domain name
